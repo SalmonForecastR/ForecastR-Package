@@ -6,6 +6,7 @@
 \usage{
 doBoot(
   data,
+  data.sibreg,
   args.fitmodel = list(model = "Naive", settings = list(avg.yrs = 3)),
   args.calcfc = list(fc.yr = NULL, settings = NULL),
   args.boot = list(boot.type = c("meboot", "stlboot"), boot.n = 100, plot.diagnostics =

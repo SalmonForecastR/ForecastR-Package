@@ -68,9 +68,6 @@ An object of class \code{seasexpl} containing: \itemize{
 Construct seasonal plots of various styles for a given time
   series. The series can automatically detrended as needed.
 }
-\examples{
-
-}
 \author{
 Nikolaos Kourentzes, \email{nikolaos@kourentzes.com}.
 }

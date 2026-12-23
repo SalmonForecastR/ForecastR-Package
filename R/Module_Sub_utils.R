@@ -33,7 +33,6 @@ include.dependencies <- function(){
 #' @import rmarkdown
 #' @import rstanarm
 #' @import ciTools
-#' @import 
 #' @return Nothing returned.
 #' @export
 

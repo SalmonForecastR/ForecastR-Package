@@ -7,15 +7,14 @@
 plotModelFit(
   fit.obj,
   options = list(plot.which = "all", age.which = "all", plot.add = FALSE),
+  axis.label = "Abundance",
   fc.add = NULL,
+  formula.show = TRUE,
   tracing = FALSE
 )
 }
 \arguments{
-\item{fc.add}{}
-}
-\value{
-
+\item{axis.label}{label for the value axis (in the app this is extracted from the data file, with user option to modify)}
 }
 \description{
 Plot a model fit...

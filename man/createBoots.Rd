@@ -20,9 +20,6 @@ createBoots(
 
 \item{plot.diagnostics}{some text}
 }
-\value{
-
-}
 \description{
 Bootstrap and reformat raw data
 }

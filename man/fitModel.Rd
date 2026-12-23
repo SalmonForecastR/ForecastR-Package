@@ -6,7 +6,8 @@
 \usage{
 fitModel(
   model = c("Naive", "ReturnRate", "Mechanistic", "SibRegSimple", "SibRegKalman",
-    "SibRegLogPower", "SibRegPooledSimple", "TimeSeriesArima", "TimeSeriesExpSmooth"),
+    "SibRegLogPower", "SibRegPooledSimple", "SibRegPooledLogPower", "SibRegComplex",
+    "TimeSeriesArima", "TimeSeriesExpSmooth", "NoAgeCovar"),
   data = NULL,
   data.sibreg = NULL,
   settings = NULL,

@@ -23,9 +23,6 @@ bootSeries(
 
 \item{plot.type}{some text}
 }
-\value{
-
-}
 \description{
 Create bootstrap matrix from a single series
 }
